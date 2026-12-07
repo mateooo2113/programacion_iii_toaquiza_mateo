@@ -113,3 +113,4 @@ for (let pedido of pedidos) {
     }
 }
 console.log("Número de pedidos exitosos: " + exitosos);
+
